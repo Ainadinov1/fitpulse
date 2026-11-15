@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Outside (feat. Ellie Goulding)",
+    "artist": "Calvin Harris",
+    "audio_src": "/audio/track_1.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/82/9b/ad/829bad2c-bc33-019d-4efc-542fbb1c5a63/mzaf_18088172290124678789.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 2,
+    "title": "Sweet but Psycho",
+    "artist": "Ava Max",
+    "audio_src": "/audio/track_2.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/7d/96/ac/7d96acd9-0cec-f5af-4fab-8a93c3b6cbc3/mzaf_6373469644118153896.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/94/74/1e/94741ee9-bb3c-4c9f-da27-e04d9878faae/075679797032.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 3,
+    "title": "Beautiful",
+    "artist": "Eminem",
+    "audio_src": null,
+    "preview_url": null,
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video112/v4/7d/9a/90/7d9a90bf-1c37-40bd-78c0-43fa5e28608e/dj.mjlgeegd.jpg/600x600bb.jpg",
+    "duration_str": "Apple Music"
+  },
+  {
+    "id": 4,
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "audio_src": "/audio/track_4.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/ab/27/3b/ab273b22-1eb1-dd49-5332-5ef70c35683b/mzaf_4912325324633099647.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music116/v4/c8/d3/42/c8d342af-26d9-3ec2-c511-e1eaf860e299/13UABIM57787.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 5,
+    "title": "How Deep Is Your Love",
+    "artist": "Calvin Harris, Disciples",
+    "audio_src": "/audio/track_5.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/13/2c/b7/132cb7a9-928b-c64e-fe4f-c61b8c38fc3d/mzaf_4521510701504312373.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/0a/14/ec/0a14ecf0-e123-f439-723f-d72f38a6d2f9/886445437676.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 6,
+    "title": "Supermassive Black Hole",
+    "artist": "Muse",
+    "audio_src": "/audio/track_6.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/76/4a/63/764a63c0-9533-97ce-51a5-31a23b57f2eb/mzaf_3187296926844362175.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c1/5d/4ac15dc9-2ae6-1d5b-3add-43bae227f941/825646095452.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 7,
+    "title": "Can't Hold Us (feat. Ray Dalton)",
+    "artist": "Macklemore & Ryan Lewis",
+    "audio_src": "/audio/track_7.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/71/bb/72/71bb7251-2e3c-0e02-8cd6-8e4a0218c398/mzaf_17925527612221098407.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/5f/81/5e5f81c7-849e-63f6-6ffd-8801145bfd97/707541525398.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 8,
+    "title": "Walk",
+    "artist": "Kwabs",
+    "audio_src": "/audio/track_8.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bd/5b/ba/bd5bba36-c6f9-7689-83b6-0dd181d0196f/mzaf_5871103365978903412.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/39/97/e9/3997e92d-92d8-9adb-0e21-bc5e550e4067/825646208180.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 9,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "audio_src": "/audio/track_9.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/3f/36/c03f367a-b66b-fd0a-a54c-30f8250c4410/mzaf_12768434238801682952.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 10,
+    "title": "Remember the Name (feat. Styles of Beyond)",
+    "artist": "Fort Minor",
+    "audio_src": null,
+    "preview_url": null,
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Features/bb/80/4b/dj.hzxsatcy.tif/600x600bb.jpg",
+    "duration_str": "Apple Music"
+  },
+  {
+    "id": 11,
+    "title": "White Mustang",
+    "artist": "Lana Del Rey",
+    "audio_src": "/audio/track_11.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/23/99/dd/2399dd79-d0fc-0534-aa13-be95de5b64d8/mzaf_8377941742904078872.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/d3/81/fcd381c9-451f-0917-da01-06678a92b85c/17UMGIM90308.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 12,
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "audio_src": "/audio/track_12.m4a",
+    "preview_url": "https://video-ssl.itunes.apple.com/itunes-assets/Video124/v4/f3/f5/37/f3f53723-da19-c809-7509-606d4923e024/mzvf_13413453038473496412.1920w.h264lc.U.p.m4v",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Video124/v4/68/84/bd/6884bdbf-46b1-b3cc-88a5-3bc63fdabcf3/08UMGIM26502.crop.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 13,
+    "title": "Ла-ла-ла",
+    "artist": "Жанна Фриске",
+    "audio_src": "/audio/track_13.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/e9/2a/82/e92a82e4-dc8d-5bb2-8288-53da431d06b6/mzaf_5744306509015228204.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music221/v4/10/6a/65/106a6568-f768-bab2-65d4-225b6466371a/5016122292082.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 14,
+    "title": "Чубина",
+    "artist": "East Duo",
+    "audio_src": "/audio/track_14.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/4e/d7/00/4ed700f6-8c0a-5d02-9c9e-71f88f2fa9c7/mzaf_3975097987456636086.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/28/d3/d928d3f2-4fda-2fcd-0cbf-9cffb209961e/26421404-8302-48e5-925a-7e5c6614499d.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  },
+  {
+    "id": 15,
+    "title": "La Cheyenne",
+    "artist": "El De Las R's",
+    "audio_src": "/audio/track_15.m4a",
+    "preview_url": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/3e/6b/84/3e6b842b-187d-89da-c9e5-b0440dccbd90/mzaf_4087718599003038850.plus.aac.p.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ce/c7/c8/cec7c887-d92b-7b75-be00-cd5625715e3b/050742349257_cover.jpg/600x600bb.jpg",
+    "duration_str": "0:30"
+  }
+]

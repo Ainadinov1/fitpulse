@@ -1,0 +1,18 @@
+{
+  "name": "FitPulse — Hardcore Workout, Nutrition & Music",
+  "short_name": "FitPulse",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0A0B10",
+  "theme_color": "#0A0B10",
+  "orientation": "portrait-primary",
+  "description": "Hardcore workout routines, exercise database, Apple Music player, and nutrition guide.",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

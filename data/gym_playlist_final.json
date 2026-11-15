@@ -1,0 +1,137 @@
+[
+  {
+    "id": 1,
+    "title": "Outside (feat. Ellie Goulding)",
+    "artist": "Calvin Harris",
+    "src": "/audio/track_1.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/da/50/cc/da50cc80-3515-a38d-369b-0d700ffd249d/886444820448.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 2,
+    "title": "Sweet but Psycho",
+    "artist": "Ava Max",
+    "src": "/audio/track_2.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music118/v4/82/96/33/829633d2-e11f-6f2b-3f33-d4e205ff15df/075679872401.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 3,
+    "title": "Beautiful",
+    "artist": "Eminem",
+    "src": "/audio/track_3.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/ec/6f/8d/ec6f8d2c-d9a4-7a06-2eba-999c6aefa46e/00602527307756.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 4,
+    "title": "Firework",
+    "artist": "Katy Perry",
+    "src": "/audio/track_4.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/cf/3a/a3/cf3aa3ef-731b-6b77-1277-eaa9975ee27e/13UABIM57790.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 5,
+    "title": "How Deep Is Your Love",
+    "artist": "Calvin Harris, Disciples",
+    "src": "/audio/track_5.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music125/v4/04/5c/85/045c85d9-94cb-a9c7-f39b-aa5b7e803c04/dj.dkdebfmh.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 6,
+    "title": "Supermassive Black Hole",
+    "artist": "Muse",
+    "src": "/audio/track_6.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/4a/c1/5d/4ac15dc9-2ae6-1d5b-3add-43bae227f941/825646095452.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 7,
+    "title": "Can't Hold Us (feat. Ray Dalton)",
+    "artist": "Macklemore & Ryan Lewis",
+    "src": "/audio/track_7.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/5e/5f/81/5e5f81c7-849e-63f6-6ffd-8801145bfd97/707541525398.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 8,
+    "title": "Walk",
+    "artist": "Kwabs",
+    "src": "/audio/track_8.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/70/d4/8b/70d48bb9-d70e-84f6-dd69-8f135376b160/825646138074.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 9,
+    "title": "Believer",
+    "artist": "Imagine Dragons",
+    "src": "/audio/track_9.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/11/7a/b8/117ab805-6811-8929-18b9-0fad7baf0c25/17UMGIM98210.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 10,
+    "title": "Remember the Name (feat. Styles of Beyond)",
+    "artist": "Fort Minor",
+    "src": "/audio/track_10.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music124/v4/e8/e3/fd/e8e3fd40-94e1-5637-01fc-f852a24a61ee/093624992066.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 11,
+    "title": "White Mustang",
+    "artist": "Lana Del Rey",
+    "src": "/audio/track_11.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music126/v4/fc/d3/81/fcd381c9-451f-0917-da01-06678a92b85c/17UMGIM90308.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 12,
+    "title": "Poker Face",
+    "artist": "Lady Gaga",
+    "src": "/audio/track_12.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music115/v4/1b/98/88/1b9888da-6a1f-bff0-ec03-518f445019f6/19UMGIM73435.rgb.jpg/600x600bb.jpg",
+    "duration_str": "Full",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 13,
+    "title": "Ла-ла-ла",
+    "artist": "Жанна Фриске",
+    "src": "/audio/track_13.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music114/v4/38/94/d1/3894d135-688a-2d2e-3f38-8913412bbfbe/cover.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 14,
+    "title": "Чубина",
+    "artist": "East Duo",
+    "src": "/audio/track_14.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d9/28/d3/d928d3f2-4fda-2fcd-0cbf-9cffb209961e/26421404-8302-48e5-925a-7e5c6614499d.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  },
+  {
+    "id": 15,
+    "title": "La Cheyenne",
+    "artist": "El De Las R's",
+    "src": "/audio/track_15.m4a",
+    "artwork": "https://is1-ssl.mzstatic.com/image/thumb/Music211/v4/d4/05/44/d4054457-2882-b281-d1f6-1fd14214d6be/26UMGIM98418.rgb.jpg/600x600bb.jpg",
+    "duration_str": "0:30",
+    "playlist_url": "https://music.apple.com/kz/playlist/gym/pl.u-XkD0vBrC2raNrq2?l=ru"
+  }
+]
